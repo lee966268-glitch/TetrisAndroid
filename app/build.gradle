@@ -1,0 +1,4 @@
+plugins { id 'com.android.application' }
+android { compileSdk 34
+ defaultConfig { applicationId 'com.example.tetris' minSdk 21 targetSdk 34 versionCode 1 versionName '1.0'}
+}
